@@ -1,0 +1,11 @@
+
+[
+  {
+    "modid": "pulsebuild",
+    "name": "PULSE BUILD MOD",
+    "description": "Purple and black building blocks for Minecraft 1.12.2",
+    "version": "1.0",
+    "mcversion": "1.12.2",
+    "authorList": ["PULSE Team"]
+  }
+]
